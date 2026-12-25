@@ -153,11 +153,18 @@ code {
   color: var(--ink);
 }
 
-/* 截图 */
-.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+/* 截图 — 完整显示不裁切，点按查看大图 */
+.section-note { font-size: 13.5px; color: var(--muted); margin: -16px 0 22px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
 .shot { padding: 12px; }
-.shot img { border: 1.5px solid var(--line); border-radius: 10px; width: 100%; object-fit: cover; object-position: top; aspect-ratio: 4 / 3; background: var(--light); }
-.shot-tall img { aspect-ratio: 9 / 13; }
+.shot a { display: block; border-radius: 10px; cursor: zoom-in; }
+.shot img {
+  width: 100%;
+  height: auto;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--light);
+}
 .shot figcaption { font-size: 14px; font-weight: 700; padding: 10px 4px 2px; }
 
 /* 下载面板 */
@@ -200,4 +207,15 @@ code {
   .download-panel { grid-template-columns: 1fr; padding: 26px; }
   .nav { gap: 14px; }
   .nav > a:not(.btn) { font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+  .topbar { min-height: 60px; gap: 10px; width: min(1120px, 94%); }
+  .brand { gap: 8px; }
+  .brand img:first-child { width: 32px; }
+  .brand .wordmark { width: 96px; }
+  .nav { gap: 12px; }
+  .nav > a:not(.btn) { font-size: 14px; }
+  .nav .btn-small { padding: 7px 10px; font-size: 13px; }
+  .hero-facts { gap: 8px 14px; font-size: 13px; }
 }

@@ -153,12 +153,10 @@ code {
   color: var(--ink);
 }
 
-/* 截图 — 完整显示不裁切，点按查看大图 */
-.section-note { font-size: 13.5px; color: var(--muted); margin: -16px 0 22px; }
+/* 截图 — 完整显示不裁切 */
 .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 @media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
 .shot { padding: 12px; }
-.shot a { display: block; border-radius: 10px; cursor: zoom-in; }
 .shot img {
   width: 100%;
   height: auto;

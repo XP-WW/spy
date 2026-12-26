@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" fill="#211f1c" stroke="#211f1c" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="m42 56-13-3m15-7-10-7m111 8 8-11m-1 17 14-6" fill="none"/>
+  <g transform="rotate(-10 88 63)">
+    <rect x="57" y="11" width="68" height="104" rx="13"/>
+    <rect x="53" y="7" width="67" height="104" rx="12" fill="#97ccf9"/>
+    <rect x="60" y="15" width="53" height="80" rx="7" fill="#fffdf4" stroke-width="3"/>
+    <path d="M76 15h21q0 6-4 6H80q-4 0-4-6Z"/>
+    <path d="M80 103h14M74 51q13-12 26 0m-30-8q17-15 34 0M80 59q7-6 14 0" fill="none" stroke-width="5"/>
+    <circle cx="87" cy="68" r="3" stroke-width="1"/>
+    <path d="m68 80 5 7m1-9 6 9" stroke="#aadaed" stroke-width="3"/>
+  </g>
+  <g transform="translate(128 80) rotate(9)">
+    <circle cx="3" cy="3" r="29"/>
+    <circle r="29" fill="#ffcd32"/>
+    <path d="M-15-13h11V-2h-11ZM4-13h10V-2H4ZM-15 5h11v10h-11ZM4 5h4v5h6v5M4 14v1m10-10h.1" fill="none" stroke-width="4"/>
+  </g>
+  <path d="M34 75q1 10 10 11-9 1-10 11-2-10-11-11 9-1 11-11Zm103-69q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11Z" fill="#ffe57a" stroke-width="2.8"/>
+</svg>
